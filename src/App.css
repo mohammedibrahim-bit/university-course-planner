@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  background: #f1f5f9;
+  color: #111827;
+}
+
+.sidebar {
+  width: 240px;
+  background: #0f172a;
+  color: white;
+  padding: 30px 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar p {
+  margin: 18px 0;
+  color: #cbd5e1;
+}
+
+.sidebar button {
+  margin-top: 30px;
+  width: 100%;
+}
+
+.main {
+  flex: 1;
+  padding: 35px;
+}
+
+h1 {
+  margin-bottom: 25px;
+  color: #0f172a;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.summary div,
+.gpa-card,
+.card,
+table {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.summary div {
+  padding: 22px;
+}
+
+.summary h3 {
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.summary h2 {
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.gpa-card {
+  padding: 22px;
+  margin-bottom: 25px;
+}
+
+.progress-bar {
+  height: 16px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+}
+
+.card {
+  padding: 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+input,
+select,
+button {
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+input,
+select {
+  border: 1px solid #d1d5db;
+  color: #111827;
+  background: white;
+}
+
+input::placeholder {
+  color: #6b7280;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+th {
+  background: #0f172a;
+  color: white;
+  padding: 16px;
+}
+
+td {
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+td button {
+  background: #ef4444;
+  padding: 8px 14px;
+}
+
+td button:hover {
+  background: #dc2626;
+}
+
+/* Dark Mode */
+.dark {
+  background: #020617;
+  color: white;
+}
+
+.dark .main h1 {
+  color: white;
+}
+
+.dark .summary div,
+.dark .gpa-card,
+.dark .card,
+.dark table {
+  background: #1e293b;
+  color: white;
+}
+
+.dark .summary h2,
+.dark .summary h3,
+.dark td {
+  color: white;
+}
+
+.dark input,
+.dark select {
+  background: #334155;
+  color: white;
+  border: 1px solid #475569;
+}
+
+.dark input::placeholder {
+  color: #cbd5e1;
+}
+
+.dark th {
+  background: #334155;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 13px;
+  }
+}
